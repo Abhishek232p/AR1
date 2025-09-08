@@ -9,5 +9,7 @@ export default defineConfig({
   },
   define: {
     'process.env': {}
-  }
+  },
+  // Base URL for production deployment
+  base: '/'
 });
